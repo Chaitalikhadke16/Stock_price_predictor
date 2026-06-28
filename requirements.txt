@@ -1,0 +1,25 @@
+# requirements.txt
+# ─────────────────────────────────────────────────────────────
+# Stock Price Predictor — Dependencies
+# ─────────────────────────────────────────────────────────────
+#
+# ZERO external packages needed!
+# Only Python built-in modules are used:
+#
+#   math        — sqrt, log (for statistics)
+#   os, sys     — path handling, exit
+#
+# To run the app:
+#   python main.py
+#
+# To run tests:
+#   python test_predictor.py
+#
+# ─────────────────────────────────────────────────────────────
+# OPTIONAL — future upgrades (do NOT install now):
+# ─────────────────────────────────────────────────────────────
+# numpy==1.26.4        → faster math / matrix operations
+# pandas==2.2.2        → load real CSV stock data
+# matplotlib==3.9.0    → real charts and graphs
+# scikit-learn==1.5.0  → advanced ML models (SVR, Random Forest)
+# yfinance==0.2.40     → download real-time stock data from Yahoo Finance
